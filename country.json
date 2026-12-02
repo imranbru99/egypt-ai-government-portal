@@ -1,0 +1,1329 @@
+{
+  "name": "Egypt",
+  "slug": "egypt",
+  "iso2": "EG",
+  "accent": "#CE1126",
+  "capital": "Cairo",
+  "officialName": "جمهورية مصر العربية",
+  "tagline": "Cairo and the governorates, through Prime Minister Madbouly's second cabinet.",
+  "population": "About 114 million",
+  "departmentsOnline": 24,
+  "languages": [
+    "Arabic"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "The Madbouly cabinet's Egyptian ministries, including awqaf and supply.",
+    "Governorate, markaz or qism, and village or shiakha.",
+    "The ration card, the health ministry and Thanaweya Amma stay with their own desks."
+  ],
+  "priorityServices": [
+    "defence",
+    "interior",
+    "foreign",
+    "finance",
+    "planning",
+    "justice"
+  ],
+  "nationalFocus": "Keep the ration card with supply, clinics with health and population, and schools with education.",
+  "geo": {
+    "levels": [
+      "Governorate",
+      "Markaz or qism",
+      "Village or shiakha"
+    ],
+    "regions": [
+      {
+        "name": "Cairo",
+        "districts": [
+          {
+            "name": "Nasr City",
+            "areas": [
+              "Hay Awal",
+              "Hay Thani"
+            ]
+          },
+          {
+            "name": "Maadi",
+            "areas": [
+              "Maadi",
+              "Zahraa El Maadi"
+            ]
+          },
+          {
+            "name": "Helwan",
+            "areas": [
+              "Helwan",
+              "15 May"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Giza",
+        "districts": [
+          {
+            "name": "Dokki",
+            "areas": [
+              "Dokki",
+              "Agouza"
+            ]
+          },
+          {
+            "name": "6th of October",
+            "areas": [
+              "Sheikh Zayed",
+              "Hadayek October"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Alexandria",
+        "districts": [
+          {
+            "name": "Montaza",
+            "areas": [
+              "Mandara",
+              "Asafra"
+            ]
+          },
+          {
+            "name": "Amreya",
+            "areas": [
+              "Amreya",
+              "King Mariout"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sharqia",
+        "districts": [
+          {
+            "name": "Zagazig",
+            "areas": [
+              "Zagazig",
+              "El Qenayat"
+            ]
+          },
+          {
+            "name": "10th of Ramadan",
+            "areas": [
+              "El Hay El Awal",
+              "El Hay El Thani"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Aswan",
+        "districts": [
+          {
+            "name": "Aswan",
+            "areas": [
+              "Aswan",
+              "Shallal"
+            ]
+          },
+          {
+            "name": "Edfu",
+            "areas": [
+              "Edfu",
+              "El Radisiya"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Red Sea",
+        "districts": [
+          {
+            "name": "Hurghada",
+            "areas": [
+              "El Dahar",
+              "El Kawther"
+            ]
+          },
+          {
+            "name": "Marsa Alam",
+            "areas": [
+              "Marsa Alam",
+              "Port Ghalib"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and the prime minister leads the cabinet, which was reshuffled in February 2026.",
+  "executive": "President Abdel Fattah el-Sisi is head of state and Prime Minister Mostafa Madbouly leads the second Madbouly cabinet, sworn in on 3 July 2024 and reshuffled in February 2026. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Egypt services for President el-Sisi and Prime Minister Mostafa Madbouly: health and population, education, the ration card at supply, and finance, across the 27 governorates.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mostafa_Madbouly",
+    "https://www.cabinet.gov.eg/",
+    "https://www.presidency.eg/"
+  ],
+  "ministries": [
+    {
+      "slug": "defence",
+      "name": "وزارة الدفاع والإنتاج الحربي (Defence and Military Production)",
+      "description": "وزارة الدفاع والإنتاج الحربي (Defence and Military Production) is the desk residents of جمهورية مصر العربية use for Military service file, Exemption certificate, and Military production tender. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Military service file",
+          "description": "Military service file is a live service of وزارة الدفاع والإنتاج الحربي (Defence and Military Production). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Exemption certificate",
+          "description": "Exemption certificate is a live service of وزارة الدفاع والإنتاج الحربي (Defence and Military Production). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Military production tender",
+          "description": "Military production tender is a live service of وزارة الدفاع والإنتاج الحربي (Defence and Military Production). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Military service file file was sent back because the name on the form does not match the civil register used by وزارة الدفاع والإنتاج الحربي (Defence and Military Production).",
+        "The receipt for Exemption certificate is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Military production tender without travelling twice."
+      ],
+      "documentTips": [
+        "For Military service file, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Exemption certificate, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service file",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة الدفاع والإنتاج الحربي (Defence and Military Production). Ask whether Military service file is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Military service file with the name and date already held for Exemption certificate."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Military production tender."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "وزارة الداخلية (Interior)",
+      "description": "وزارة الداخلية (Interior) is the desk residents of جمهورية مصر العربية use for National ID card, Police report, and Traffic licence file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "National ID card",
+          "description": "National ID card is a live service of وزارة الداخلية (Interior). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is a live service of وزارة الداخلية (Interior). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Traffic licence file",
+          "description": "Traffic licence file is a live service of وزارة الداخلية (Interior). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A National ID card file was sent back because the name on the form does not match the civil register used by وزارة الداخلية (Interior).",
+        "The receipt for Police report is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Traffic licence file without travelling twice."
+      ],
+      "documentTips": [
+        "For National ID card, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Police report, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National ID card",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة الداخلية (Interior). Ask whether National ID card is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for National ID card with the name and date already held for Police report."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Traffic licence file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "وزارة الخارجية والهجرة (Foreign Affairs and Emigration)",
+      "description": "وزارة الخارجية والهجرة (Foreign Affairs and Emigration) is the desk residents of جمهورية مصر العربية use for Egyptian passport, Apostille, and Expatriate registration. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Egyptian passport",
+          "description": "Egyptian passport is a live service of وزارة الخارجية والهجرة (Foreign Affairs and Emigration). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apostille",
+          "description": "Apostille is a live service of وزارة الخارجية والهجرة (Foreign Affairs and Emigration). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Expatriate registration",
+          "description": "Expatriate registration is a live service of وزارة الخارجية والهجرة (Foreign Affairs and Emigration). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Egyptian passport file was sent back because the name on the form does not match the civil register used by وزارة الخارجية والهجرة (Foreign Affairs and Emigration).",
+        "The receipt for Apostille is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Expatriate registration without travelling twice."
+      ],
+      "documentTips": [
+        "For Egyptian passport, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Apostille, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Egyptian passport",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة الخارجية والهجرة (Foreign Affairs and Emigration). Ask whether Egyptian passport is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Egyptian passport with the name and date already held for Apostille."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Expatriate registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "وزارة المالية (Finance)",
+      "description": "وزارة المالية (Finance) is the desk residents of جمهورية مصر العربية use for ETA tax return, Tax card, and Customs declaration. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "ETA tax return",
+          "description": "ETA tax return is a live service of وزارة المالية (Finance). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tax card",
+          "description": "Tax card is a live service of وزارة المالية (Finance). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is a live service of وزارة المالية (Finance). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A ETA tax return file was sent back because the name on the form does not match the civil register used by وزارة المالية (Finance).",
+        "The receipt for Tax card is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Customs declaration without travelling twice."
+      ],
+      "documentTips": [
+        "For ETA tax return, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Tax card, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ETA tax return",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة المالية (Finance). Ask whether ETA tax return is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for ETA tax return with the name and date already held for Tax card."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Customs declaration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "planning",
+      "name": "وزارة التخطيط والتنمية الاقتصادية والتعاون الدولي (Planning and International Cooperation)",
+      "description": "وزارة التخطيط والتنمية الاقتصادية والتعاون الدولي (Planning and International Cooperation) is the desk residents of جمهورية مصر العربية use for Public investment plan, Development cooperation file, and Project monitoring sheet. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Public investment plan",
+          "description": "Public investment plan is a live service of وزارة التخطيط والتنمية الاقتصادية والتعاون الدولي (Planning and International Cooperation). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Development cooperation file",
+          "description": "Development cooperation file is a live service of وزارة التخطيط والتنمية الاقتصادية والتعاون الدولي (Planning and International Cooperation). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Project monitoring sheet",
+          "description": "Project monitoring sheet is a live service of وزارة التخطيط والتنمية الاقتصادية والتعاون الدولي (Planning and International Cooperation). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Public investment plan file was sent back because the name on the form does not match the civil register used by وزارة التخطيط والتنمية الاقتصادية والتعاون الدولي (Planning and International Cooperation).",
+        "The receipt for Development cooperation file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Project monitoring sheet without travelling twice."
+      ],
+      "documentTips": [
+        "For Public investment plan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Development cooperation file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public investment plan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة التخطيط والتنمية الاقتصادية والتعاون الدولي (Planning and International Cooperation). Ask whether Public investment plan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Public investment plan with the name and date already held for Development cooperation file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Project monitoring sheet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "وزارة العدل (Justice)",
+      "description": "وزارة العدل (Justice) is the desk residents of جمهورية مصر العربية use for Civil-status extract, Criminal-record certificate, and Notarial power of attorney. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Civil-status extract",
+          "description": "Civil-status extract is a live service of وزارة العدل (Justice). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Criminal-record certificate",
+          "description": "Criminal-record certificate is a live service of وزارة العدل (Justice). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Notarial power of attorney",
+          "description": "Notarial power of attorney is a live service of وزارة العدل (Justice). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Civil-status extract file was sent back because the name on the form does not match the civil register used by وزارة العدل (Justice).",
+        "The receipt for Criminal-record certificate is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Notarial power of attorney without travelling twice."
+      ],
+      "documentTips": [
+        "For Civil-status extract, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Criminal-record certificate, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil-status extract",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة العدل (Justice). Ask whether Civil-status extract is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Civil-status extract with the name and date already held for Criminal-record certificate."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Notarial power of attorney."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "awqaf",
+      "name": "وزارة الأوقاف (Awqaf)",
+      "description": "وزارة الأوقاف (Awqaf) is the desk residents of جمهورية مصر العربية use for Waqf registration, Mosque permit, and Endowment account. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Waqf registration",
+          "description": "Waqf registration is a live service of وزارة الأوقاف (Awqaf). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Mosque permit",
+          "description": "Mosque permit is a live service of وزارة الأوقاف (Awqaf). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Endowment account",
+          "description": "Endowment account is a live service of وزارة الأوقاف (Awqaf). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Waqf registration file was sent back because the name on the form does not match the civil register used by وزارة الأوقاف (Awqaf).",
+        "The receipt for Mosque permit is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Endowment account without travelling twice."
+      ],
+      "documentTips": [
+        "For Waqf registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Mosque permit, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Waqf registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة الأوقاف (Awqaf). Ask whether Waqf registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Waqf registration with the name and date already held for Mosque permit."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Endowment account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "health",
+      "name": "وزارة الصحة والسكان (Health and Population)",
+      "description": "وزارة الصحة والسكان (Health and Population) is the desk residents of جمهورية مصر العربية use for Health insurance enrolment, Vaccination certificate, and Hospital licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Health insurance enrolment",
+          "description": "Health insurance enrolment is a live service of وزارة الصحة والسكان (Health and Population). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vaccination certificate",
+          "description": "Vaccination certificate is a live service of وزارة الصحة والسكان (Health and Population). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Hospital licence",
+          "description": "Hospital licence is a live service of وزارة الصحة والسكان (Health and Population). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Health insurance enrolment file was sent back because the name on the form does not match the civil register used by وزارة الصحة والسكان (Health and Population).",
+        "The receipt for Vaccination certificate is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Hospital licence without travelling twice."
+      ],
+      "documentTips": [
+        "For Health insurance enrolment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Vaccination certificate, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Health insurance enrolment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة الصحة والسكان (Health and Population). Ask whether Health insurance enrolment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Health insurance enrolment with the name and date already held for Vaccination certificate."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Hospital licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "وزارة التربية والتعليم والتعليم الفني (Education and Technical Education)",
+      "description": "وزارة التربية والتعليم والتعليم الفني (Education and Technical Education) is the desk residents of جمهورية مصر العربية use for Thanaweya Amma entry, School transfer, and Technical diploma. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Thanaweya Amma entry",
+          "description": "Thanaweya Amma entry is a live service of وزارة التربية والتعليم والتعليم الفني (Education and Technical Education). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "School transfer",
+          "description": "School transfer is a live service of وزارة التربية والتعليم والتعليم الفني (Education and Technical Education). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Technical diploma",
+          "description": "Technical diploma is a live service of وزارة التربية والتعليم والتعليم الفني (Education and Technical Education). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Thanaweya Amma entry file was sent back because the name on the form does not match the civil register used by وزارة التربية والتعليم والتعليم الفني (Education and Technical Education).",
+        "The receipt for School transfer is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Technical diploma without travelling twice."
+      ],
+      "documentTips": [
+        "For Thanaweya Amma entry, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For School transfer, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Thanaweya Amma entry",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة التربية والتعليم والتعليم الفني (Education and Technical Education). Ask whether Thanaweya Amma entry is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Thanaweya Amma entry with the name and date already held for School transfer."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Technical diploma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "higher-education",
+      "name": "وزارة التعليم العالي والبحث العلمي (Higher Education and Scientific Research)",
+      "description": "وزارة التعليم العالي والبحث العلمي (Higher Education and Scientific Research) is the desk residents of جمهورية مصر العربية use for Thanaweya coordination placement, University enrolment, and Degree equivalency. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "University",
+      "services": [
+        {
+          "name": "Thanaweya coordination placement",
+          "description": "Thanaweya coordination placement is a live service of وزارة التعليم العالي والبحث العلمي (Higher Education and Scientific Research). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "University enrolment",
+          "description": "University enrolment is a live service of وزارة التعليم العالي والبحث العلمي (Higher Education and Scientific Research). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Degree equivalency",
+          "description": "Degree equivalency is a live service of وزارة التعليم العالي والبحث العلمي (Higher Education and Scientific Research). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Thanaweya coordination placement file was sent back because the name on the form does not match the civil register used by وزارة التعليم العالي والبحث العلمي (Higher Education and Scientific Research).",
+        "The receipt for University enrolment is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Degree equivalency without travelling twice."
+      ],
+      "documentTips": [
+        "For Thanaweya coordination placement, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For University enrolment, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Thanaweya coordination placement",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة التعليم العالي والبحث العلمي (Higher Education and Scientific Research). Ask whether Thanaweya coordination placement is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Thanaweya coordination placement with the name and date already held for University enrolment."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Degree equivalency."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "supply",
+      "name": "وزارة التموين والتجارة الداخلية (Supply and Internal Trade)",
+      "description": "وزارة التموين والتجارة الداخلية (Supply and Internal Trade) is the desk residents of جمهورية مصر العربية use for Ration card, Bakery flour quota, and Supply-office grievance. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Receipt",
+      "services": [
+        {
+          "name": "Ration card",
+          "description": "Ration card is a live service of وزارة التموين والتجارة الداخلية (Supply and Internal Trade). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bakery flour quota",
+          "description": "Bakery flour quota is a live service of وزارة التموين والتجارة الداخلية (Supply and Internal Trade). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Supply-office grievance",
+          "description": "Supply-office grievance is a live service of وزارة التموين والتجارة الداخلية (Supply and Internal Trade). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Ration card file was sent back because the name on the form does not match the civil register used by وزارة التموين والتجارة الداخلية (Supply and Internal Trade).",
+        "The receipt for Bakery flour quota is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Supply-office grievance without travelling twice."
+      ],
+      "documentTips": [
+        "For Ration card, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Bakery flour quota, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ration card",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة التموين والتجارة الداخلية (Supply and Internal Trade). Ask whether Ration card is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Ration card with the name and date already held for Bakery flour quota."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Supply-office grievance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "petroleum",
+      "name": "وزارة البترول والثروة المعدنية (Petroleum and Mineral Resources)",
+      "description": "وزارة البترول والثروة المعدنية (Petroleum and Mineral Resources) is the desk residents of جمهورية مصر العربية use for Butane cylinder register, Fuel-station licence, and Mining concession. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Butane cylinder register",
+          "description": "Butane cylinder register is a live service of وزارة البترول والثروة المعدنية (Petroleum and Mineral Resources). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fuel-station licence",
+          "description": "Fuel-station licence is a live service of وزارة البترول والثروة المعدنية (Petroleum and Mineral Resources). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Mining concession",
+          "description": "Mining concession is a live service of وزارة البترول والثروة المعدنية (Petroleum and Mineral Resources). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Butane cylinder register file was sent back because the name on the form does not match the civil register used by وزارة البترول والثروة المعدنية (Petroleum and Mineral Resources).",
+        "The receipt for Fuel-station licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Mining concession without travelling twice."
+      ],
+      "documentTips": [
+        "For Butane cylinder register, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fuel-station licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Butane cylinder register",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة البترول والثروة المعدنية (Petroleum and Mineral Resources). Ask whether Butane cylinder register is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Butane cylinder register with the name and date already held for Fuel-station licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Mining concession."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "electricity",
+      "name": "وزارة الكهرباء والطاقة المتجددة (Electricity and Renewable Energy)",
+      "description": "وزارة الكهرباء والطاقة المتجددة (Electricity and Renewable Energy) is the desk residents of جمهورية مصر العربية use for Electricity connection, Meter complaint, and Renewable-energy permit. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Electricity connection",
+          "description": "Electricity connection is a live service of وزارة الكهرباء والطاقة المتجددة (Electricity and Renewable Energy). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Meter complaint",
+          "description": "Meter complaint is a live service of وزارة الكهرباء والطاقة المتجددة (Electricity and Renewable Energy). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Renewable-energy permit",
+          "description": "Renewable-energy permit is a live service of وزارة الكهرباء والطاقة المتجددة (Electricity and Renewable Energy). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Electricity connection file was sent back because the name on the form does not match the civil register used by وزارة الكهرباء والطاقة المتجددة (Electricity and Renewable Energy).",
+        "The receipt for Meter complaint is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Renewable-energy permit without travelling twice."
+      ],
+      "documentTips": [
+        "For Electricity connection, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Meter complaint, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity connection",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة الكهرباء والطاقة المتجددة (Electricity and Renewable Energy). Ask whether Electricity connection is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Electricity connection with the name and date already held for Meter complaint."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Renewable-energy permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "housing",
+      "name": "وزارة الإسكان والمرافق والمجتمعات العمرانية (Housing and Utilities)",
+      "description": "وزارة الإسكان والمرافق والمجتمعات العمرانية (Housing and Utilities) is the desk residents of جمهورية مصر العربية use for Social housing application, New-city plot, and Utility connection. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Social housing application",
+          "description": "Social housing application is a live service of وزارة الإسكان والمرافق والمجتمعات العمرانية (Housing and Utilities). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "New-city plot",
+          "description": "New-city plot is a live service of وزارة الإسكان والمرافق والمجتمعات العمرانية (Housing and Utilities). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Utility connection",
+          "description": "Utility connection is a live service of وزارة الإسكان والمرافق والمجتمعات العمرانية (Housing and Utilities). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Social housing application file was sent back because the name on the form does not match the civil register used by وزارة الإسكان والمرافق والمجتمعات العمرانية (Housing and Utilities).",
+        "The receipt for New-city plot is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Utility connection without travelling twice."
+      ],
+      "documentTips": [
+        "For Social housing application, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For New-city plot, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social housing application",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة الإسكان والمرافق والمجتمعات العمرانية (Housing and Utilities). Ask whether Social housing application is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Social housing application with the name and date already held for New-city plot."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Utility connection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "وزارة النقل (Transport)",
+      "description": "وزارة النقل (Transport) is the desk residents of جمهورية مصر العربية use for Railway reservation file, Driving licence, and Vehicle licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Train",
+      "services": [
+        {
+          "name": "Railway reservation file",
+          "description": "Railway reservation file is a live service of وزارة النقل (Transport). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is a live service of وزارة النقل (Transport). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vehicle licence",
+          "description": "Vehicle licence is a live service of وزارة النقل (Transport). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Railway reservation file file was sent back because the name on the form does not match the civil register used by وزارة النقل (Transport).",
+        "The receipt for Driving licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Vehicle licence without travelling twice."
+      ],
+      "documentTips": [
+        "For Railway reservation file, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Driving licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Railway reservation file",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة النقل (Transport). Ask whether Railway reservation file is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Railway reservation file with the name and date already held for Driving licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Vehicle licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "communications",
+      "name": "وزارة الاتصالات وتكنولوجيا المعلومات (Communications and Information Technology)",
+      "description": "وزارة الاتصالات وتكنولوجيا المعلومات (Communications and Information Technology) is the desk residents of جمهورية مصر العربية use for Digital Egypt service, Telecom licence, and National ID digital activation. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Radio",
+      "services": [
+        {
+          "name": "Digital Egypt service",
+          "description": "Digital Egypt service is a live service of وزارة الاتصالات وتكنولوجيا المعلومات (Communications and Information Technology). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Telecom licence",
+          "description": "Telecom licence is a live service of وزارة الاتصالات وتكنولوجيا المعلومات (Communications and Information Technology). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "National ID digital activation",
+          "description": "National ID digital activation is a live service of وزارة الاتصالات وتكنولوجيا المعلومات (Communications and Information Technology). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Digital Egypt service file was sent back because the name on the form does not match the civil register used by وزارة الاتصالات وتكنولوجيا المعلومات (Communications and Information Technology).",
+        "The receipt for Telecom licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts National ID digital activation without travelling twice."
+      ],
+      "documentTips": [
+        "For Digital Egypt service, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Telecom licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Digital Egypt service",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة الاتصالات وتكنولوجيا المعلومات (Communications and Information Technology). Ask whether Digital Egypt service is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Digital Egypt service with the name and date already held for Telecom licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about National ID digital activation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "وزارة الزراعة واستصلاح الأراضي (Agriculture and Land Reclamation)",
+      "description": "وزارة الزراعة واستصلاح الأراضي (Agriculture and Land Reclamation) is the desk residents of جمهورية مصر العربية use for Farmer card, Land-reclamation plot, and Veterinary certificate. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Farmer card",
+          "description": "Farmer card is a live service of وزارة الزراعة واستصلاح الأراضي (Agriculture and Land Reclamation). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Land-reclamation plot",
+          "description": "Land-reclamation plot is a live service of وزارة الزراعة واستصلاح الأراضي (Agriculture and Land Reclamation). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Veterinary certificate",
+          "description": "Veterinary certificate is a live service of وزارة الزراعة واستصلاح الأراضي (Agriculture and Land Reclamation). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Farmer card file was sent back because the name on the form does not match the civil register used by وزارة الزراعة واستصلاح الأراضي (Agriculture and Land Reclamation).",
+        "The receipt for Land-reclamation plot is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Veterinary certificate without travelling twice."
+      ],
+      "documentTips": [
+        "For Farmer card, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Land-reclamation plot, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer card",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة الزراعة واستصلاح الأراضي (Agriculture and Land Reclamation). Ask whether Farmer card is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Farmer card with the name and date already held for Land-reclamation plot."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Veterinary certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "irrigation",
+      "name": "وزارة الموارد المائية والري (Water Resources and Irrigation)",
+      "description": "وزارة الموارد المائية والري (Water Resources and Irrigation) is the desk residents of جمهورية مصر العربية use for Irrigation turn, Well permit, and Drainage complaint. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Leaf",
+      "services": [
+        {
+          "name": "Irrigation turn",
+          "description": "Irrigation turn is a live service of وزارة الموارد المائية والري (Water Resources and Irrigation). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Well permit",
+          "description": "Well permit is a live service of وزارة الموارد المائية والري (Water Resources and Irrigation). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Drainage complaint",
+          "description": "Drainage complaint is a live service of وزارة الموارد المائية والري (Water Resources and Irrigation). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Irrigation turn file was sent back because the name on the form does not match the civil register used by وزارة الموارد المائية والري (Water Resources and Irrigation).",
+        "The receipt for Well permit is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Drainage complaint without travelling twice."
+      ],
+      "documentTips": [
+        "For Irrigation turn, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Well permit, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Irrigation turn",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة الموارد المائية والري (Water Resources and Irrigation). Ask whether Irrigation turn is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Irrigation turn with the name and date already held for Well permit."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Drainage complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "solidarity",
+      "name": "وزارة التضامن الاجتماعي (Social Solidarity)",
+      "description": "وزارة التضامن الاجتماعي (Social Solidarity) is the desk residents of جمهورية مصر العربية use for Takaful and Karama, Disability pension, and Social-unit file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "Takaful and Karama",
+          "description": "Takaful and Karama is a live service of وزارة التضامن الاجتماعي (Social Solidarity). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Disability pension",
+          "description": "Disability pension is a live service of وزارة التضامن الاجتماعي (Social Solidarity). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Social-unit file",
+          "description": "Social-unit file is a live service of وزارة التضامن الاجتماعي (Social Solidarity). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Takaful and Karama file was sent back because the name on the form does not match the civil register used by وزارة التضامن الاجتماعي (Social Solidarity).",
+        "The receipt for Disability pension is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Social-unit file without travelling twice."
+      ],
+      "documentTips": [
+        "For Takaful and Karama, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Disability pension, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Takaful and Karama",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة التضامن الاجتماعي (Social Solidarity). Ask whether Takaful and Karama is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Takaful and Karama with the name and date already held for Disability pension."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Social-unit file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "local",
+      "name": "وزارة التنمية المحلية (Local Development)",
+      "description": "وزارة التنمية المحلية (Local Development) is the desk residents of جمهورية مصر العربية use for Governorate service request, Local market permit, and Village development file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Governorate service request",
+          "description": "Governorate service request is a live service of وزارة التنمية المحلية (Local Development). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Local market permit",
+          "description": "Local market permit is a live service of وزارة التنمية المحلية (Local Development). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Village development file",
+          "description": "Village development file is a live service of وزارة التنمية المحلية (Local Development). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Governorate service request file was sent back because the name on the form does not match the civil register used by وزارة التنمية المحلية (Local Development).",
+        "The receipt for Local market permit is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Village development file without travelling twice."
+      ],
+      "documentTips": [
+        "For Governorate service request, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Local market permit, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Governorate service request",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة التنمية المحلية (Local Development). Ask whether Governorate service request is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Governorate service request with the name and date already held for Local market permit."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Village development file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "manpower",
+      "name": "وزارة العمل (Manpower)",
+      "description": "وزارة العمل (Manpower) is the desk residents of جمهورية مصر العربية use for Work permit, Labour inspection, and Social-insurance start. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Work permit",
+          "description": "Work permit is a live service of وزارة العمل (Manpower). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Labour inspection",
+          "description": "Labour inspection is a live service of وزارة العمل (Manpower). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Social-insurance start",
+          "description": "Social-insurance start is a live service of وزارة العمل (Manpower). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Work permit file was sent back because the name on the form does not match the civil register used by وزارة العمل (Manpower).",
+        "The receipt for Labour inspection is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Social-insurance start without travelling twice."
+      ],
+      "documentTips": [
+        "For Work permit, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Labour inspection, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Work permit",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة العمل (Manpower). Ask whether Work permit is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Work permit with the name and date already held for Labour inspection."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Social-insurance start."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "وزارة البيئة (Environment)",
+      "description": "وزارة البيئة (Environment) is the desk residents of جمهورية مصر العربية use for Environmental approval, Waste permit, and Protected-area pass. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Environmental approval",
+          "description": "Environmental approval is a live service of وزارة البيئة (Environment). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Waste permit",
+          "description": "Waste permit is a live service of وزارة البيئة (Environment). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Protected-area pass",
+          "description": "Protected-area pass is a live service of وزارة البيئة (Environment). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Environmental approval file was sent back because the name on the form does not match the civil register used by وزارة البيئة (Environment).",
+        "The receipt for Waste permit is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Protected-area pass without travelling twice."
+      ],
+      "documentTips": [
+        "For Environmental approval, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Waste permit, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental approval",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة البيئة (Environment). Ask whether Environmental approval is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Environmental approval with the name and date already held for Waste permit."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Protected-area pass."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tourism",
+      "name": "وزارة السياحة والآثار (Tourism and Antiquities)",
+      "description": "وزارة السياحة والآثار (Tourism and Antiquities) is the desk residents of جمهورية مصر العربية use for Hotel licence, Antiquities research permit, and Tour-guide licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Hotel licence",
+          "description": "Hotel licence is a live service of وزارة السياحة والآثار (Tourism and Antiquities). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Antiquities research permit",
+          "description": "Antiquities research permit is a live service of وزارة السياحة والآثار (Tourism and Antiquities). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tour-guide licence",
+          "description": "Tour-guide licence is a live service of وزارة السياحة والآثار (Tourism and Antiquities). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Hotel licence file was sent back because the name on the form does not match the civil register used by وزارة السياحة والآثار (Tourism and Antiquities).",
+        "The receipt for Antiquities research permit is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Tour-guide licence without travelling twice."
+      ],
+      "documentTips": [
+        "For Hotel licence, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Antiquities research permit, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hotel licence",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة السياحة والآثار (Tourism and Antiquities). Ask whether Hotel licence is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Hotel licence with the name and date already held for Antiquities research permit."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Tour-guide licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "وزارة الثقافة (Culture)",
+      "description": "وزارة الثقافة (Culture) is the desk residents of جمهورية مصر العربية use for Cultural palace programme, Artist syndicate file, and Heritage listing. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Cultural palace programme",
+          "description": "Cultural palace programme is a live service of وزارة الثقافة (Culture). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Artist syndicate file",
+          "description": "Artist syndicate file is a live service of وزارة الثقافة (Culture). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Heritage listing",
+          "description": "Heritage listing is a live service of وزارة الثقافة (Culture). The counter in جمهورية مصر العربية records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Cultural palace programme file was sent back because the name on the form does not match the civil register used by وزارة الثقافة (Culture).",
+        "The receipt for Artist syndicate file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Heritage listing without travelling twice."
+      ],
+      "documentTips": [
+        "For Cultural palace programme, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Artist syndicate file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cultural palace programme",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at وزارة الثقافة (Culture). Ask whether Cultural palace programme is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Cultural palace programme with the name and date already held for Artist syndicate file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Heritage listing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
